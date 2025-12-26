@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON GYM - Build Your Body Strong</title>
+    <meta name="description" content="Pusat kebugaran terbaik dengan fasilitas lengkap, pelatih profesional, dan program latihan yang efektif.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Alpine.js -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script defer src="script.js"></script>
+</head>
+<body x-data="{ mobileMenuOpen: false }">
+
+    <!-- Header Section -->
+    <header class="header-section">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand text-white fs-2 fw-bold brand-font" href="#">
+                    IRON <span class="text-primary-custom">GYM</span>
+                </a>
+                <button class="navbar-toggler bg-white" type="button" @click="mobileMenuOpen = !mobileMenuOpen">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" :class="{'show': mobileMenuOpen}">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+                        <li class="nav-item"><a class="nav-link active" href="#home" @click="mobileMenuOpen = false">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about" @click="mobileMenuOpen = false">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#classes" @click="mobileMenuOpen = false">Classes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#schedule" @click="mobileMenuOpen = false">Schedule</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact" @click="mobileMenuOpen = false">Contact</a></li>
+                    </ul>
+                    <div class="ms-lg-4 text-center mt-3 mt-lg-0">
+                        <a href="#contact" class="btn btn-primary-custom" @click="mobileMenuOpen = false">Join Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <p class="hero-subtitle text-uppercase mb-3">Shape Your Body</p>
+                    <h1 class="hero-title text-white">BE <span class="text-primary-custom">STRONG</span><br>TRAINING HARD</h1>
+                    <a href="#classes" class="btn btn-primary-custom btn-lg mt-3">Get Info</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Features -->
+    <section id="about" class="py-5" style="background-color: #0a0a0a;">
+        <div class="container py-5">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <span class="text-primary-custom brand-font fw-bold fs-5">Why Choose Us?</span>
+                    <h2 class="display-5 text-white fw-bold mt-2">PUSH YOUR LIMITS FORWARD</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3 text-center">
+                    <div class="p-4 rounded bg-dark h-100 feature-box">
+                        <i class="bi bi-bicycle fs-1 text-primary-custom mb-4 d-block"></i>
+                        <h4 class="text-white mb-3">Modern Equipment</h4>
+                        <p class="text-gray small">Peralatan canggih dan terbaru untuk menunjang latihan maksimal Anda.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="p-4 rounded bg-dark h-100 feature-box">
+                        <i class="bi bi-heart-pulse fs-1 text-primary-custom mb-4 d-block"></i>
+                        <h4 class="text-white mb-3">Healthy Nutrition</h4>
+                        <p class="text-gray small">Konsultasi nutrisi gratis untuk mendukung program diet dan bulking Anda.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="p-4 rounded bg-dark h-100 feature-box">
+                        <i class="bi bi-person-video3 fs-1 text-primary-custom mb-4 d-block"></i>
+                        <h4 class="text-white mb-3">Pro Training</h4>
+                        <p class="text-gray small">Durasikan latihan dengan Personal Trainer berpengalaman dan bersertifikat.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="p-4 rounded bg-dark h-100 feature-box">
+                        <i class="bi bi-heart fs-1 text-primary-custom mb-4 d-block"></i>
+                        <h4 class="text-white mb-3">Unique to Your Needs</h4>
+                        <p class="text-gray small">Program yang disesuaikan dengan kebutuhan tubuh dan tujuan Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes" class="py-5">
+        <div class="container py-5">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <span class="text-primary-custom brand-font fw-bold fs-5">Our Classes</span>
+                    <h2 class="display-5 text-white fw-bold mt-2">WHAT WE CAN OFFER</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Class 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="class-card" style="background-image: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=2070&auto=format&fit=crop');">
+                        <div class="class-content">
+                            <span class="text-primary-custom fw-bold text-uppercase small">Strength</span>
+                            <h3 class="text-white fw-bold">Weight Lifting</h3>
+                            <a href="#" class="text-white text-decoration-none small text-uppercase">Read More <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Class 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="class-card" style="background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=2070&auto=format&fit=crop');">
+                        <div class="class-content">
+                            <span class="text-primary-custom fw-bold text-uppercase small">Cardio</span>
+                            <h3 class="text-white fw-bold">Indoor Cycling</h3>
+                            <a href="#" class="text-white text-decoration-none small text-uppercase">Read More <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Class 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="class-card" style="background-image: url('https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=2069&auto=format&fit=crop');">
+                        <div class="class-content">
+                            <span class="text-primary-custom fw-bold text-uppercase small">Flexibility</span>
+                            <h3 class="text-white fw-bold">Yoga Flow</h3>
+                            <a href="#" class="text-white text-decoration-none small text-uppercase">Read More <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section with Alpine.js -->
+    <section id="schedule" class="py-5" style="background-color: #0a0a0a;" x-data="{ activeTab: 'senin' }">
+        <div class="container py-5">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <span class="text-primary-custom brand-font fw-bold fs-5">Class Schedule</span>
+                    <h2 class="display-5 text-white fw-bold mt-2">FIND YOUR TIME</h2>
+                </div>
+            </div>
+            
+            <!-- Tabs -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8">
+                    <ul class="nav nav-pills justify-content-center">
+                        <li class="nav-item">
+                            <a class="nav-link cursor-pointer" :class="{ 'active': activeTab === 'senin' }" @click.prevent="activeTab = 'senin'" href="#">Monday</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link cursor-pointer" :class="{ 'active': activeTab === 'selasa' }" @click.prevent="activeTab = 'selasa'" href="#">Tuesday</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link cursor-pointer" :class="{ 'active': activeTab === 'rabu' }" @click.prevent="activeTab = 'rabu'" href="#">Wednesday</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <!-- Monday -->
+                    <div x-show="activeTab === 'senin'" x-transition.opacity>
+                        <table class="table table-dark table-hover text-center align-middle">
+                            <thead>
+                                <tr class="text-primary-custom text-uppercase">
+                                    <th class="py-4">Time</th>
+                                    <th class="py-4">Class</th>
+                                    <th class="py-4">Trainer</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="py-4">08:00 - 09:00</td>
+                                    <td class="py-4 fw-bold">Morning Yoga</td>
+                                    <td class="py-4">Sarah Smith</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4">16:00 - 17:30</td>
+                                    <td class="py-4 fw-bold">Body Building</td>
+                                    <td class="py-4">Mark Doe</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4">19:00 - 20:00</td>
+                                    <td class="py-4 fw-bold">HIIT Cardio</td>
+                                    <td class="py-4">Jenny W</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Tuesday -->
+                    <div x-show="activeTab === 'selasa'" x-transition.opacity style="display: none;">
+                        <table class="table table-dark table-hover text-center align-middle">
+                            <thead>
+                                <tr class="text-primary-custom text-uppercase">
+                                    <th class="py-4">Time</th>
+                                    <th class="py-4">Class</th>
+                                    <th class="py-4">Trainer</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="py-4">10:00 - 11:00</td>
+                                    <td class="py-4 fw-bold">Zumba Dance</td>
+                                    <td class="py-4">Lisa Park</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4">17:00 - 18:30</td>
+                                    <td class="py-4 fw-bold">Crossfit</td>
+                                    <td class="py-4">Alex Stone</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Wednesday -->
+                    <div x-show="activeTab === 'rabu'" x-transition.opacity style="display: none;">
+                        <table class="table table-dark table-hover text-center align-middle">
+                            <thead>
+                                <tr class="text-primary-custom text-uppercase">
+                                    <th class="py-4">Time</th>
+                                    <th class="py-4">Class</th>
+                                    <th class="py-4">Trainer</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="py-4">09:00 - 10:30</td>
+                                    <td class="py-4 fw-bold">Power Lifting</td>
+                                    <td class="py-4">Big Mike</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4">18:30 - 20:00</td>
+                                    <td class="py-4 fw-bold">Boxing</td>
+                                    <td class="py-4">Tyson Jr.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Banner -->
+    <!-- Gallery Marquee -->
+    <section class="py-5 bg-dark overflow-hidden">
+        <div class="marquee-container">
+            <div class="marquee-content" style="animation-direction: normal;">
+                <!-- Set 1 (8 Images) -->
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=2069&auto=format&fit=crop" alt="Gym 1"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=2069&auto=format&fit=crop" alt="Gym 2"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?q=80&w=2069&auto=format&fit=crop" alt="Gym 3"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=2070&auto=format&fit=crop" alt="Gym 4"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop" alt="Gym 5"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=2069&auto=format&fit=crop" alt="Gym 6"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=2070&auto=format&fit=crop" alt="Gym 7"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=2070&auto=format&fit=crop" alt="Gym 8"></div>
+
+                <!-- Set 2 (Duplicate) -->
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=2069&auto=format&fit=crop" alt="Gym 1"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=2069&auto=format&fit=crop" alt="Gym 2"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?q=80&w=2069&auto=format&fit=crop" alt="Gym 3"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=2070&auto=format&fit=crop" alt="Gym 4"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop" alt="Gym 5"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=2069&auto=format&fit=crop" alt="Gym 6"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=2069&auto=format&fit=crop" alt="Gym 7"></div>
+                <div class="marquee-item"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=2070&auto=format&fit=crop" alt="Gym 8"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Calculator Section with Alpine.js -->
+    <section class="bmi-section py-5 px-3">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="display-5 fw-bold mb-4 text-white">CALCULATE YOUR BMI</h2>
+                    <p class="text-gray mb-4">Body Mass Index (BMI) adalah kalkulasi sederhana untuk mengetahui apakah berat badan Anda ideal. Masukkan data Anda di bawah ini.</p>
+                    
+                    <div x-data="bmiCalculator()" class="card bg-dark border-0 p-4 rounded-3">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="number" x-model.number="height" class="form-control form-control-dark" placeholder="Tinggi / Height (cm)">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="number" x-model.number="weight" class="form-control form-control-dark" placeholder="Berat / Weight (kg)">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="number" class="form-control form-control-dark" placeholder="Umur / Age (Optional)">
+                            </div>
+                            <div class="col-md-6">
+                                <select class="form-control form-control-dark">
+                                    <option>Male</option>
+                                    <option>Female</option>
+                                </select>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button @click="calculateBMI()" class="btn btn-primary-custom w-100">Calculate Now</button>
+                            </div>
+                        </div>
+
+                        <!-- Result Display -->
+                        <div x-show="bmi > 0" x-transition class="mt-4 p-3 border border-secondary rounded text-center">
+                            <p class="text-gray mb-0 small text-uppercase">Your BMI is:</p>
+                            <h3 class="text-white fw-bold display-6 my-2" x-text="bmi"></h3>
+                            <p class="mb-0 fw-bold" 
+                               :class="{
+                                   'text-info': status === 'Underweight',
+                                   'text-success': status === 'Normal / Healthy',
+                                   'text-warning': status === 'Overweight',
+                                   'text-danger': status === 'Obese'
+                               }" 
+                               x-text="status"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 position-relative d-none d-lg-block">
+                     <!-- Image for BMI section if needed, or keeping it clean text -->
+                     <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=2070&auto=format&fit=crop" class="img-fluid rounded shadow-lg" alt="Fitness fit">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="pt-5 pb-3 text-white">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand text-white fs-2 fw-bold brand-font mb-4 d-block" href="#">
+                        IRON <span class="text-primary-custom">GYM</span>
+                    </a>
+                    <p class="text-gray">Kami berdedikasi untuk membantu Anda mencapai bentuk tubuh impian dengan fasilitas terbaik dan komunitas yang mendukung.</p>
+                    <div class="d-flex gap-3 text-white mt-4">
+                        <i class="bi bi-facebook fs-5 cursor-pointer hover-primary"></i>
+                        <i class="bi bi-instagram fs-5 cursor-pointer hover-primary"></i>
+                        <i class="bi bi-twitter fs-5 cursor-pointer hover-primary"></i>
+                        <i class="bi bi-youtube fs-5 cursor-pointer hover-primary"></i>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1">
+                    <h5 class="fw-bold mb-4 brand-font">Useful Links</h5>
+                    <ul class="list-unstyled text-gray">
+                        <li class="mb-2"><a href="#" class="text-reset text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="#" class="text-reset text-decoration-none">Classes</a></li>
+                        <li class="mb-2"><a href="#" class="text-reset text-decoration-none">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-4 brand-font">Support</h5>
+                    <ul class="list-unstyled text-gray">
+                        <li class="mb-2"><a href="#" class="text-reset text-decoration-none">Login</a></li>
+                        <li class="mb-2"><a href="#" class="text-reset text-decoration-none">My Account</a></li>
+                        <li class="mb-2"><a href="#" class="text-reset text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4 brand-font">Contact Info</h5>
+                    <ul class="list-unstyled text-gray">
+                        <li class="mb-3"><i class="bi bi-geo-alt text-primary-custom me-2"></i>Jl. Fitness No. 88, Jakarta</li>
+                        <li class="mb-3"><i class="bi bi-telephone text-primary-custom me-2"></i>(021) 123-4567</li>
+                        <li class="mb-3"><i class="bi bi-envelope text-primary-custom me-2"></i>contact@irongym.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-4 text-center">
+                <p class="text-gray small mb-0">Copyright &copy; 2024 IRON GYM. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
